@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+    font-family:'Orbitron',sans-serif;
+}
+
+#canvas-container{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    z-index:-1;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 50px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.05);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+    z-index:100;
+}
+
+nav h2{
+    color:#00e5ff;
+}
+
+.hero,
+.panel,
+.future,
+.cta{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:6rem;
+    color:#00e5ff;
+    text-shadow:0 0 30px cyan;
+}
+
+.hero p{
+    font-size:1.5rem;
+    margin-top:20px;
+}
+
+.panel{
+    backdrop-filter:blur(12px);
+}
+
+.panel h2{
+    font-size:4rem;
+    color:#8a2be2;
+    margin-bottom:20px;
+}
+
+.panel p{
+    max-width:700px;
+    line-height:1.8;
+}
+
+.future h1{
+    font-size:8rem;
+    color:#00ffff;
+    text-shadow:
+    0 0 20px cyan,
+    0 0 50px cyan;
+}
+
+.cta h1{
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 40px;
+    border:none;
+    cursor:pointer;
+    border-radius:40px;
+    font-size:1rem;
+    background:linear-gradient(
+        45deg,
+        #00e5ff,
+        #8a2be2
+    );
+    color:white;
+    box-shadow:
+    0 0 25px cyan;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.panel h2{
+    font-size:2rem;
+}
+
+.future h1{
+    font-size:4rem;
+}
+
+}
